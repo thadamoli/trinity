@@ -1,5 +1,5 @@
 # trinity
-Unlock 120fps for Free Fire.
+Unlock 120fps in Free Fire.
 
 # How to Use
 1. Enable Trinity module
